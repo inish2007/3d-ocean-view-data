@@ -64,5 +64,4 @@ depth → change time → click an Argo marker → see real observation → see
 model (SST) value at that point → see difference → explain value.
 
 ## 11. Current status
-Update this section as phases complete. As of project start: architecture
-and data-source decisions are locked; no code written yet.
+Phases 0, 1, 2, 3, 4, 5, 6, and 7 are complete and verified. Reliability and offline cache preservation are verified, fresh ingestion refresh completed, and the full 3x end-to-end demo flow suite runs with zero errors.
